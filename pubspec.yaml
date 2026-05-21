@@ -1,0 +1,52 @@
+name: cockroach_network
+description: Decentralized BitTorrent-style short-video social network.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Crypto
+  pointycastle: ^4.0.0
+  bip340: ^0.3.1
+  bech32: ^0.2.2
+  crypto: ^3.0.7
+  convert: ^3.1.2
+
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.5
+
+  # Networking
+  web_socket_channel: ^3.0.3
+  http: ^1.2.2
+
+  # P2P / WebRTC
+  flutter_webrtc: ^0.14.1
+
+  # Video
+  camera: ^0.11.1
+  video_compress: ^3.1.4
+  video_player: ^2.9.2
+
+  # Background
+  flutter_background_service: ^5.0.8
+
+  # Permissions + share
+  permission_handler: ^11.3.1
+  share_plus: ^12.0.2
+  cryptography: ^2.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
